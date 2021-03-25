@@ -1,0 +1,5 @@
+- Add the option to the appropriate list in route_helpers.options_list
+- Add the option to forms.InputForm
+- Add the option to html_generator.make_boxes
+- Implement the option in the calculator
+- Make a test (if possible)
